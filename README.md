@@ -55,3 +55,4 @@ User can also click the CANCEL button and go back to the home screen.
 -	**Windows**: WASD is used for moving the character. F for shooting magic fireball, up-arrow for weapon switching, left arrow to bring in/out shield, down arrow for jumping and right arrow is for attacking.
 
 
+# fighterBrawl
