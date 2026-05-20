@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fighting game docs logo">
+  <rect width="64" height="64" rx="12" fill="#20242b"/>
+  <path d="M14 41h16l-4 9h-8l-4-9Z" fill="#d64045"/>
+  <path d="M34 14h16l-4 9h-8l-4-9Z" fill="#f2c94c"/>
+  <path d="M20 25h24v7H20zM17 34h30v5H17z" fill="#fff"/>
+</svg>
